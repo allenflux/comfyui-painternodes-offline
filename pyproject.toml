@@ -1,0 +1,15 @@
+[project]
+name = "comfyui-painternodes-offline"
+description = "Offline-ready, memory-guarded repackaging of ComfyUI-PainterNodes with zero startup pip/network side effects and preflight RAM/VRAM OOM guards."
+version = "1.4.6"
+license = { file = "LICENSE" }
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/allenflux/comfyui-painternodes-offline"
+Upstream = "https://github.com/princepainter/ComfyUI-PainterNodes.git"
+
+[tool.comfy]
+PublisherId = "thirdparty"
+DisplayName = "ComfyUI-PainterNodes (Offline)"
+Icon = ""
