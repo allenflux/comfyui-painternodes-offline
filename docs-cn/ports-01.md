@@ -1,4 +1,4 @@
-# ComfyUI-PainterNodes · 接线图册
+# PainterNodes · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[下一页](ports-02.md)
 
@@ -21,15 +21,7 @@
 
 工作流标识 `PainterV2AV`　·　菜单 `Painter/LTXV`
 
-```mermaid
-flowchart LR
-    N["Painter V2AV"]
-    A["video_vae · VAE<br/>audio_vae · VAE<br/>image · IMAGE<br/>video · IMAGE<br/>另有 6 项"] -->|必填| N
-    N -->|输出| Z["audio_latent · LATENT<br/>video_latent · LATENT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Painter V2AV · 接线图](art/node-001.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -52,15 +44,7 @@ flowchart LR
 
 工作流标识 `PainterSigmasGraph`　·　菜单 `Painter/Sigmas`
 
-```mermaid
-flowchart LR
-    N["Painter Sigmas Graph"]
-    A["steps · INT<br/>start_step · INT<br/>graph_data · STRING"] -->|必填| N
-    N -->|输出| Z["sigmas · SIGMAS"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Painter Sigmas Graph · 接线图](art/node-002.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -75,15 +59,7 @@ flowchart LR
 
 工作流标识 `PainterSizeSettings`　·　菜单 `Painter/Utils`
 
-```mermaid
-flowchart LR
-    N["Painter H3 Size Settings"]
-    A["aspect_ratio · COMBO<br/>resolution · COMBO<br/>duration · FLOAT"] -->|必填| N
-    N -->|输出| Z["width · INT<br/>height · INT<br/>num_frames · INT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Painter H3 Size Settings · 接线图](art/node-003.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -100,15 +76,7 @@ flowchart LR
 
 工作流标识 `PainterResizeImages`　·　菜单 `Painter/Utils`
 
-```mermaid
-flowchart LR
-    N["Painter Resize Images"]
-    A["images · IMAGE<br/>long_edge · INT"] -->|必填| N
-    N -->|输出| Z["image · IMAGE<br/>width · INT<br/>height · INT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Painter Resize Images · 接线图](art/node-004.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -124,15 +92,7 @@ flowchart LR
 
 工作流标识 `PainterTextOverlay`　·　菜单 `PainterNodes`
 
-```mermaid
-flowchart LR
-    N["Painter Text Overlay"]
-    A["image · IMAGE<br/>text · STRING<br/>x_margin · INT<br/>y_margin · INT<br/>另有 2 项"] -->|必填| N
-    N -->|输出| Z["image · IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Painter Text Overlay · 接线图](art/node-005.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -150,15 +110,7 @@ flowchart LR
 
 工作流标识 `PainterMinimaxH3LatentUpscaler`　·　菜单 `PainterNodes/latent`
 
-```mermaid
-flowchart LR
-    N["Minimax H3 Latent Upscaler (3D)"]
-    A["latent · LATENT<br/>model_name · COMBO<br/>width · INT<br/>height · INT<br/>另有 2 项"] -->|必填| N
-    N -->|输出| Z["LATENT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Minimax H3 Latent Upscaler (3D) · 接线图](art/node-006.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -176,17 +128,7 @@ flowchart LR
 
 工作流标识 `PainterVRAM`　·　菜单 `VRAM`
 
-```mermaid
-flowchart LR
-    N["Painter VRAM"]
-    A["reserved · FLOAT<br/>mode · COMBO<br/>clean_gpu_before · BOOLEAN<br/>auto_max · FLOAT<br/>另有 1 项"] -->|必填| N
-    B["anything · *"] -->|可选| N
-    N -->|输出| Z["output · *<br/>reserved_gb · FLOAT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Painter VRAM · 接线图](art/node-007.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -207,15 +149,7 @@ flowchart LR
 
 工作流标识 `VideoInfoLoaded`　·　菜单 `VideoInfo`
 
-```mermaid
-flowchart LR
-    N["VideoInfoLoaded"]
-    A["video · VHS_VIDEOINFO"] -->|必填| N
-    N -->|输出| Z["fps · FLOAT<br/>Frame_count · INT<br/>width · INT<br/>height · INT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![VideoInfoLoaded · 接线图](art/node-008.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -231,15 +165,7 @@ flowchart LR
 
 工作流标识 `VideoInfoSource`　·　菜单 `VideoInfo`
 
-```mermaid
-flowchart LR
-    N["VideoInfoSource"]
-    A["video · VHS_VIDEOINFO"] -->|必填| N
-    N -->|输出| Z["fps · FLOAT<br/>Frame_count · INT<br/>width · INT<br/>height · INT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![VideoInfoSource · 接线图](art/node-009.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -255,17 +181,7 @@ flowchart LR
 
 工作流标识 `PainterFluxImageEdit`　·　菜单 `advanced/conditioning`
 
-```mermaid
-flowchart LR
-    N["Painter Flux Image Edit"]
-    A["clip · CLIP<br/>prompt · STRING<br/>batch_size · INT<br/>width · INT<br/>另有 1 项"] -->|必填| N
-    B["vae · VAE<br/>image_0_mask · MASK<br/>images · COMFY_AUTOGROW_V3"] -->|可选| N
-    N -->|输出| Z["positive · CONDITIONING<br/>negative · CONDITIONING<br/>latent · LATENT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Painter Flux Image Edit · 接线图](art/node-010.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

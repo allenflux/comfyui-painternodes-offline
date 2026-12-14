@@ -1,4 +1,4 @@
-# ComfyUI-PainterNodes · 接线图册
+# PainterNodes · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[上一页](ports-01.md)　·　[下一页](ports-03.md)
 
@@ -21,15 +21,7 @@
 
 工作流标识 `PainterQwenImage21`　·　菜单 `advanced/conditioning`
 
-```mermaid
-flowchart LR
-    N["Painter Qwen Image 2.1"]
-    A["clip · CLIP<br/>vae · VAE<br/>prompt · STRING<br/>images · COMFY_AUTOGROW_V3<br/>另有 3 项"] -->|必填| N
-    N -->|输出| Z["positive · CONDITIONING<br/>negative · CONDITIONING<br/>latent · LATENT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Painter Qwen Image 2.1 · 接线图](art/node-011.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -50,17 +42,7 @@ flowchart LR
 
 工作流标识 `PainterQwenImageEdit`　·　菜单 `advanced/conditioning`
 
-```mermaid
-flowchart LR
-    N["Painter Qwen Image Edit"]
-    A["clip · CLIP<br/>prompt · STRING<br/>batch_size · INT<br/>width · INT<br/>另有 1 项"] -->|必填| N
-    B["vae · VAE<br/>image0_mask · MASK<br/>images · COMFY_AUTOGROW_V3"] -->|可选| N
-    N -->|输出| Z["positive · CONDITIONING<br/>negative · CONDITIONING<br/>latent · LATENT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Painter Qwen Image Edit · 接线图](art/node-012.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -82,15 +64,7 @@ flowchart LR
 
 工作流标识 `PainterAudioUpload`　·　菜单 `audio/input`
 
-```mermaid
-flowchart LR
-    N["Painter Audio Upload"]
-    A["audio_filename · STRING<br/>trim_start · FLOAT<br/>trim_end · FLOAT"] -->|必填| N
-    N -->|输出| Z["audio · AUDIO"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Painter Audio Upload · 接线图](art/node-013.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -105,15 +79,7 @@ flowchart LR
 
 工作流标识 `PainterAudioMask`　·　菜单 `audio/mask`
 
-```mermaid
-flowchart LR
-    N["Painter Audio Mask"]
-    A["mask_points · STRING<br/>duration · FLOAT"] -->|必填| N
-    N -->|输出| Z["mask · MASK"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Painter Audio Mask · 接线图](art/node-014.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -127,15 +93,7 @@ flowchart LR
 
 工作流标识 `PainterAudioCut`　·　菜单 `audio/processing`
 
-```mermaid
-flowchart LR
-    N["Painter Audio Cut"]
-    A["audio · AUDIO<br/>frame_rate · FLOAT<br/>head_silence_frames · INT<br/>start_frame · INT<br/>另有 2 项"] -->|必填| N
-    N -->|输出| Z["trimmed_audio · AUDIO<br/>total_frame · INT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Painter Audio Cut · 接线图](art/node-015.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -154,17 +112,7 @@ flowchart LR
 
 工作流标识 `PainterFLF2V`　·　菜单 `conditioning/video_models`
 
-```mermaid
-flowchart LR
-    N["PainterFLF2V"]
-    A["positive · CONDITIONING<br/>negative · CONDITIONING<br/>vae · VAE<br/>width · INT<br/>另有 4 项"] -->|必填| N
-    B["clip_vision_start_image · CLIP_VISION_OUTPUT<br/>clip_vision_end_image · CLIP_VISION_OUTPUT<br/>start_image · IMAGE<br/>end_image · IMAGE"] -->|可选| N
-    N -->|输出| Z["positive · CONDITIONING<br/>negative · CONDITIONING<br/>latent · LATENT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![PainterFLF2V · 接线图](art/node-016.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -190,17 +138,7 @@ flowchart LR
 
 工作流标识 `PainterI2V`　·　菜单 `conditioning/video_models`
 
-```mermaid
-flowchart LR
-    N["PainterI2V"]
-    A["positive · CONDITIONING<br/>negative · CONDITIONING<br/>vae · VAE<br/>width · INT<br/>另有 4 项"] -->|必填| N
-    B["clip_vision_output · CLIP_VISION_OUTPUT<br/>start_image · IMAGE"] -->|可选| N
-    N -->|输出| Z["positive · CONDITIONING<br/>negative · CONDITIONING<br/>latent · LATENT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![PainterI2V · 接线图](art/node-017.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -224,17 +162,7 @@ flowchart LR
 
 工作流标识 `PainterI2VAdvanced`　·　菜单 `conditioning/video_models`
 
-```mermaid
-flowchart LR
-    N["PainterI2VAdvanced"]
-    A["positive · CONDITIONING<br/>negative · CONDITIONING<br/>vae · VAE<br/>width · INT<br/>另有 6 项"] -->|必填| N
-    B["clip_vision · CLIP_VISION_OUTPUT<br/>start_image · IMAGE"] -->|可选| N
-    N -->|输出| Z["high_positive · CONDITIONING<br/>high_negative · CONDITIONING<br/>low_positive · CONDITIONING<br/>low_negative · CONDITIONING<br/>另有 1 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![PainterI2VAdvanced · 接线图](art/node-018.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -262,15 +190,7 @@ flowchart LR
 
 工作流标识 `PainterFrameExtractor`　·　菜单 `image/batch`
 
-```mermaid
-flowchart LR
-    N["Painter Frame Extractor"]
-    A["image · IMAGE<br/>image1_idx · INT<br/>image2_idx · INT"] -->|必填| N
-    N -->|输出| Z["start_image · IMAGE<br/>end_image · IMAGE<br/>image1 · IMAGE<br/>image2 · IMAGE<br/>另有 2 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Painter Frame Extractor · 接线图](art/node-019.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -290,15 +210,7 @@ flowchart LR
 
 工作流标识 `PainterImageFromBatch`　·　菜单 `image/batch`
 
-```mermaid
-flowchart LR
-    N["PainterImageFromBatch"]
-    A["image · IMAGE<br/>start_from · COMBO<br/>start_frame · INT<br/>frame_count · INT"] -->|必填| N
-    N -->|输出| Z["IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![PainterImageFromBatch · 接线图](art/node-020.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

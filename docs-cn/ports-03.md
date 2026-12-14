@@ -1,4 +1,4 @@
-# ComfyUI-PainterNodes · 接线图册
+# PainterNodes · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[上一页](ports-02.md)
 
@@ -17,17 +17,7 @@
 
 工作流标识 `PainterLTX2Vomni`　·　菜单 `model/conditioning/ltxv`
 
-```mermaid
-flowchart LR
-    N["Painter LTX2V Omni"]
-    A["positive · CONDITIONING<br/>negative · CONDITIONING<br/>video_vae · VAE<br/>audio_vae · VAE<br/>另有 7 项"] -->|必填| N
-    B["start_image · IMAGE<br/>end_image · IMAGE<br/>source_video · IMAGE<br/>reference_image1 · IMAGE<br/>另有 1 项"] -->|可选| N
-    N -->|输出| Z["positive · CONDITIONING<br/>negative · CONDITIONING<br/>video_latent · LATENT<br/>audio_latent · LATENT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Painter LTX2V Omni · 接线图](art/node-021.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -58,17 +48,7 @@ flowchart LR
 
 工作流标识 `PainterMiniMaxRefToVideo`　·　菜单 `model/conditioning/minimax`
 
-```mermaid
-flowchart LR
-    N["Painter MiniMax Ref To Video"]
-    A["clip · CLIP<br/>vae · VAE<br/>audio_vae · VAE<br/>prompt · STRING<br/>另有 4 项"] -->|必填| N
-    B["ref_images · COMFY_AUTOGROW_V3<br/>ref_videos · COMFY_AUTOGROW_V3<br/>ref_video_audios · COMFY_AUTOGROW_V3<br/>ref_audios · COMFY_AUTOGROW_V3"] -->|可选| N
-    N -->|输出| Z["positive · CONDITIONING<br/>LATENT<br/>width · INT<br/>height · INT<br/>另有 2 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Painter MiniMax Ref To Video · 接线图](art/node-022.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -97,17 +77,7 @@ flowchart LR
 
 工作流标识 `PainterMiniMaxRefToVideo2`　·　菜单 `model/conditioning/minimax`
 
-```mermaid
-flowchart LR
-    N["Painter MiniMax Ref To Video 2"]
-    A["clip · CLIP<br/>vae · VAE<br/>audio_vae · VAE<br/>prompt · STRING<br/>另有 5 项"] -->|必填| N
-    B["ref_videos · COMFY_AUTOGROW_V3<br/>ref_video_audios · COMFY_AUTOGROW_V3<br/>ref_audios · COMFY_AUTOGROW_V3"] -->|可选| N
-    N -->|输出| Z["positive · CONDITIONING<br/>LATENT<br/>width · INT<br/>height · INT<br/>另有 2 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Painter MiniMax Ref To Video 2 · 接线图](art/node-023.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -136,17 +106,7 @@ flowchart LR
 
 工作流标识 `PainterMiniMaxRefToVideo3`　·　菜单 `model/conditioning/minimax`
 
-```mermaid
-flowchart LR
-    N["Painter MiniMax Ref To Video 3"]
-    A["clip · CLIP<br/>vae · VAE<br/>audio_vae · VAE<br/>prompt · STRING<br/>另有 10 项"] -->|必填| N
-    B["ref_videos · COMFY_AUTOGROW_V3<br/>ref_video_audios · COMFY_AUTOGROW_V3<br/>ref_audios · COMFY_AUTOGROW_V3"] -->|可选| N
-    N -->|输出| Z["positive · CONDITIONING<br/>LATENT<br/>prompt · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Painter MiniMax Ref To Video 3 · 接线图](art/node-024.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -177,17 +137,7 @@ flowchart LR
 
 工作流标识 `PainterMiniMaxRefToVideo6`　·　菜单 `model/conditioning/minimax`
 
-```mermaid
-flowchart LR
-    N["Painter MiniMax Ref To Video 6"]
-    A["clip · CLIP<br/>vae · VAE<br/>audio_vae · VAE<br/>prompt · STRING<br/>另有 10 项"] -->|必填| N
-    B["ref_videos · COMFY_AUTOGROW_V3<br/>ref_video_audios · COMFY_AUTOGROW_V3<br/>ref_audios · COMFY_AUTOGROW_V3"] -->|可选| N
-    N -->|输出| Z["positive · CONDITIONING<br/>LATENT<br/>prompt · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Painter MiniMax Ref To Video 6 · 接线图](art/node-025.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -218,15 +168,7 @@ flowchart LR
 
 工作流标识 `PainterImageConcat`　·　菜单 `painter/image`
 
-```mermaid
-flowchart LR
-    N["Painter Image Concat"]
-    A["images · COMFY_AUTOGROW_V3<br/>direction · COMBO<br/>max_long_edge · INT"] -->|必填| N
-    N -->|输出| Z["image · IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Painter Image Concat · 接线图](art/node-026.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
